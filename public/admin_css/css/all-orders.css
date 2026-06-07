@@ -1,0 +1,181 @@
+.dataTables_wrapper .dataTables_paginate .paginate_button.current, .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    background-color: #5c2f02;
+    border: 1px solid #5c2f02;
+    color: #5c2f02 !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    border: 1px solid white;
+    box-sizing: border-box;
+    background-color: #5c2f02;
+    cursor: pointer;
+    display: inline-block;
+    min-width: 1.5em;
+    padding: 0.5em 1em;
+    text-align: center;
+    text-decoration: none;
+}
+
+.dataTables_wrapper .dataTables_length, .dataTables_wrapper .dataTables_filter, .dataTables_wrapper .dataTables_info, .dataTables_wrapper .dataTables_processing, .dataTables_wrapper .dataTables_paginate {
+    color: #5c2f02;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current, .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    color: white !important;
+    border: 1px solid #5c2f02;
+    background-color: #5c2f02;
+    background: #5c2f02;
+}
+
+table.dataTable thead .sorting:before,
+table.dataTable thead .sorting_asc:before,
+table.dataTable thead .sorting_desc:before {
+    
+}
+
+table.dataTable thead th {
+    text-align: center;
+}
+
+table.dataTable thead th .sorting:after,
+table.dataTable thead th .sorting_asc:after,
+table.dataTable thead th .sorting_desc:after {
+    content: '\25BC'; /* Downward-pointing triangle */
+    position: absolute;
+
+}
+
+.card {
+    background-color: #fcf0d7;
+}
+
+.card-header {
+    background-color: #5c2f02;
+}
+
+.o-header {
+    color: white;
+}
+
+
+.bg-gray {
+    background-color: #fcdec2;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+.table th,
+.table td {
+    color: black;
+    border: 1px solid #421901;
+    padding: 6.5px;
+    text-align: left;
+}
+
+
+.table th {
+    background-color: #5c2f02;
+    color: white;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #e6c8ae;
+}
+
+.table tbody tr:hover {
+    background-color: #FAD9A6;
+}
+
+
+#table-container {
+    width: 100%;
+}
+/* Upward arrow for ascending sort */
+table.dataTable thead .sorting_asc:before {
+    content: '\25B2'; /* Upward-pointing triangle */
+    color: #d6b392;
+}
+
+/* Downward arrow for descending sort */
+table.dataTable thead .sorting_desc:before {
+    content: '\25BC'; /* Downward-pointing triangle */
+    color: #d6b392;
+}
+
+
+#myTable th .sorting .sorting_asc::after {
+    display: none;
+
+}
+
+#table-container {
+    border: 1px solid #5c2f02; /* Border properties */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Shadow effect */
+    padding: 20px; /* Padding for the container */
+
+}
+
+.dataTables_filter input {
+    background-color: transparent;
+    background-image: linear-gradient(brown, brown), linear-gradient(#5c2f02, #5c2f02);
+    background-position: center bottom, center calc(99%);
+    background-repeat: no-repeat;
+    background-size: 0 2px, 100% 1px;
+    border: 0 none;
+    border-radius: 0;
+    box-shadow: none;
+    float: none;
+    margin-left: 10px;
+    transition: background 0s ease-out 0s;
+}
+
+
+
+#myTable thead .sorting:after,
+#myTable thead .sorting_asc:after,
+#myTable thead .sorting_desc:after {
+    display: none;
+    content: none;
+
+}
+
+
+table.dataTable thead .sorting, table.dataTable thead .sorting_asc, table.dataTable thead .sorting_desc, table.dataTable thead .sorting_asc_disabled, table.dataTable thead .sorting_desc_disabled {
+    cursor: pointer;
+    *cursor: hand;
+
+
+}
+
+
+table.dataTable thead .sorting_desc {
+    background-image: none !important;
+}
+
+table.dataTable thead .sorting_asc {
+    background-image: none !important;
+}
+
+#myTable thead th {
+    background-color: #5c2f02; /* Change this color to your desired background color */
+    color: white; /* Text color for the header */
+
+    /* Additional styling properties if needed */
+    padding: 10px; /* Padding for the header cells */
+    border: 1px solid #ddd; /* Border for the header cells */
+}
+
+
+table.dataTable #myTable thead .sorting:after,
+table.dataTable #myTable thead .sorting_asc:after,
+table.dataTable #myTable thead .sorting_desc:after {
+    border: 5px solid blueviolet;
+    display: inline-block;
+}

@@ -1,0 +1,130 @@
+@font-face {
+    src: url(../../fonts2/Poppins-Regular.otf);
+    font-family: pop;
+}
+
+@font-face {
+    src: url(../../fonts2/Poppins-Light.otf);
+    font-family: poplight;
+}
+
+#main-wrapper {
+    background-color: beige;
+}
+
+
+body {
+    background-color: beige;
+}
+footer {
+    background-color: beige;
+}
+
+* {
+    font-family: poplight;
+}
+
+.card {
+    background-color: beige;
+}
+
+.sidebar-nav ul li.active a {
+    color: #5c2f02;
+}
+
+.sidebar-nav ul li a:hover {
+    color: #5c2f02;
+}
+
+.sidebar-nav {
+    margin-top: 9%;
+}
+
+
+.navbar {
+    background-color: #ad610e;
+}
+
+.navbar-brand {
+    background-color: #ad610e;
+}
+
+.dark-logo {
+    width: 65%;
+}
+.navbar-collapse {
+    background-color: #ad610e;
+}
+
+.left-sidebar .sidebar-nav ul#sidebarnav li a:hover i,
+.left-sidebar .sidebar-nav ul#sidebarnav li a:hover span {
+    color: #5c2f02;
+}
+
+.sidebar-nav ul li a.active i:after {
+    color: #5c2f02;
+}
+
+.sidebar-nav ul li.active a i{
+    color: #5c2f02;
+}
+
+.page-wrapper {
+    background-color: beige;
+}
+
+.left-sidebar {
+    background-color: beige;
+}
+.scroll-sidebar {
+    background-color: beige;
+
+}
+
+.sidebar-nav {
+    background-color: beige;
+}
+.sidebarnav {
+    background-color: beige;
+}
+
+
+.bg-gray {
+    background-color: #fcdec2;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+.table th,
+.table td {
+    color: black;
+    border: 1px solid #421901;
+    padding: 6.5px;
+    text-align: left;
+}
+
+
+.table th {
+    background-color: #5c2f02;
+    color: white;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #e6c8ae;
+}
+
+.table tbody tr:hover {
+    background-color: #FAD9A6;
+}
+
+.footer {
+    background-color: #ad610e;
+    z-index: 100;
+    color: white;
+}
